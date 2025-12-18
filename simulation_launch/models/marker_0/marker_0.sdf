@@ -1,0 +1,62 @@
+
+
+<?xml version="1.0" ?>
+<sdf version="1.4">
+  <model name="marker_0">
+    <static>false</static>
+    <link name="marker">
+      <gravity>true</gravity>
+      <visual name="tag">
+        <pose> 0 0 0.126 0 0 0</pose>
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>0.2 0.2</size>
+          </plane>
+        </geometry>
+        <material>
+          <diffuse>1 1 1 1</diffuse>
+          <specular>0.4 0.4 0.4 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://marker_0/tag/ar_tag_0.png</albedo_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+      <visual name="support">
+        <geometry>
+          <box>
+            <size>.25 .25 .25</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.5 0.5 0.5 1</ambient>
+          <diffuse>0.5 0.5 0.5 1</diffuse>
+          <specular>0.1 0.1 0.1 1</specular>
+        </material> 
+      </visual>
+
+      <collision name="collision">
+        <geometry>
+          <box>
+            <size>.25 .25 .25</size>
+          </box>
+        </geometry>
+      </collision>
+      <inertial>
+        <mass>2.0</mass>
+        <inertia>
+          <ixx>0.03</ixx>
+          <iyy>0.03</iyy>
+          <izz>0.03</izz>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyz>0</iyz>
+        </inertia>
+      </inertial>
+
+    </link>
+  </model>
+</sdf>
+

@@ -1,0 +1,15 @@
+#Goal
+
+float64[3] target_position
+
+---
+
+#Result 
+
+bool completed
+
+---
+
+#Feedback
+
+float64[6] current_error
